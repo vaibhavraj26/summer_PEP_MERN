@@ -1,0 +1,40 @@
+.navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 16px;
+	width: min(1120px, calc(100% - 32px));
+	margin: 16px auto 0;
+	padding: 14px 18px;
+	background: rgba(255, 255, 255, 0.9);
+	border: 1px solid #dbe3f0;
+	border-radius: 14px;
+	backdrop-filter: blur(10px);
+}
+
+.navbar-links {
+	display: flex;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.navbar-links a {
+	text-decoration: none;
+	padding: 8px 12px;
+	border-radius: 999px;
+	background: #eef3fb;
+	border: 1px solid transparent;
+}
+
+.navbar-links a:hover {
+	border-color: #c7d3e7;
+	background: #e6edf8;
+}
+
+.theme-button {
+	padding: 8px 14px;
+	border: 1px solid #c7d3e7;
+	border-radius: 999px;
+	background: #fff;
+	cursor: pointer;
+}

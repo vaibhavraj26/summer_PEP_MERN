@@ -1,0 +1,47 @@
+
+.dashboard {
+    display: grid;
+    gap: 18px;
+}
+
+.dashboard-header {
+    padding: 8px 2px 4px;
+}
+
+.eyebrow {
+    margin: 0 0 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.75rem;
+    color: #64748b;
+}
+
+.dashboard-header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.dashboard-subtitle {
+    margin: 8px 0 0;
+    color: #667085;
+}
+
+.dashboard.light {
+    color: #172033;
+}
+
+.dashboard.dark {
+    color: #eef2ff;
+}
+
+.dashboard.dark .dashboard-subtitle,
+.dashboard.dark .eyebrow,
+.dashboard.dark .card-body p {
+    color: #c7d2fe;
+}
+
+.dashboard > div:not(.dashboard-header) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+}

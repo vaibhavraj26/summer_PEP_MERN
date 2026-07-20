@@ -1,0 +1,26 @@
+.page-card {
+	width: min(520px, 100%);
+	margin: 0 auto;
+	padding: 24px;
+	background: #fff;
+	border: 1px solid #dbe3f0;
+	border-radius: 16px;
+	box-shadow: 0 8px 24px rgba(23, 32, 51, 0.06);
+}
+
+.page-label {
+	margin: 0 0 8px;
+	font-size: 0.75rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: #64748b;
+}
+
+.page-card h2 {
+	margin: 0 0 10px;
+}
+
+.page-card p:last-child {
+	margin: 0;
+	color: #667085;
+}
